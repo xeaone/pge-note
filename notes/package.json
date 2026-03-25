@@ -4,8 +4,8 @@
     "version": "1.0.0",
     "dependencies": { },
     "devDependencies": {
-        "@aws-sdk/client-cognito-identity-provider": "^3.552.0",
-        "@aws-sdk/client-dynamodb": "^3.549.0",
+        "@aws-sdk/client-cognito-identity-provider": "^3.1016.0",
+        "@aws-sdk/client-dynamodb": "^3.1016.0",
         "@aws-sdk/util-dynamodb": "^3.549.0",
         "aws-jwt-verify": "^4.0.1",
         "@types/aws-lambda": "^8.10.137",
